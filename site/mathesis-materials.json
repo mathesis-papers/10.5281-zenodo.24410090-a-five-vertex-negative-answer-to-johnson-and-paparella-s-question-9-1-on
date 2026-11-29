@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "jp2025-hadamard-closure",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/jp2025-hadamard-closure",
-  "site_url": "https://papers.trureturing.org/jp2025-hadamard-closure/",
   "doi": "10.5281/zenodo.24410091",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/jp2025-hadamard-closure",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/jp2025-hadamard-closure/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "jp2025-hadamard-closure"
 }
